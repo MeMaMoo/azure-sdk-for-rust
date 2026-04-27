@@ -386,6 +386,7 @@ impl RecoverableConnection {
                     ),
                     desired_capabilities: Some(vec![GEODR_REPLICATION_CAPABILITY.into()]),
                     custom_endpoint: self.custom_endpoint.clone(),
+                    idle_timeout: Some(Duration::seconds(60)),
                     ..Default::default()
                 }),
             )
