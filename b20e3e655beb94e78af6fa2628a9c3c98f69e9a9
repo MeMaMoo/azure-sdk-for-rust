@@ -1,0 +1,23 @@
+sdk/eventhubs/azure_messaging_eventhubs/src/common/recoverable/connection.rs
+  f5ea623369a19095 389
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.10",
+  "base_commit_sha": "b20e3e655beb94e78af6fa2628a9c3c98f69e9a9",
+  "prompts": {
+    "f5ea623369a19095": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f163a499-551f-4e57-aa1f-f6e29cd4d044",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Mark Dawes <mark.dawes@gmail.com>",
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 0,
+      "accepted_lines": 1,
+      "overriden_lines": 0
+    }
+  }
+}
